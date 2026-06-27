@@ -1,0 +1,227 @@
+/* Premium Glassmorphism and Custom Animations for Anchal ❤️ Krish 1-Year Anniversary */
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 10, 25, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(236, 72, 153, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(236, 72, 153, 0.6);
+}
+
+/* Base Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #0d0714;
+  color: #f3f4f6;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Glassmorphism Styles - Updated for Vibrant Palette Theme */
+.glass-panel {
+  background: rgba(20, 10, 30, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 20px 40px -10px rgba(236, 72, 153, 0.12), 0 10px 20px -10px rgba(139, 92, 246, 0.1);
+}
+
+.glass-card {
+  background: rgba(30, 15, 45, 0.45);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-light {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 10px 25px -5px rgba(236, 72, 153, 0.06), 0 8px 16px -8px rgba(139, 92, 246, 0.06);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(236, 72, 153, 0.4);
+  box-shadow: 0 20px 40px rgba(236, 72, 153, 0.25);
+  background: rgba(35, 18, 52, 0.6);
+}
+
+.glass-card-light:hover {
+  transform: translateY(-6px);
+  border-color: rgba(236, 72, 153, 0.5);
+  box-shadow: 0 20px 45px -5px rgba(236, 72, 153, 0.2);
+  background: rgba(255, 255, 255, 0.65);
+}
+
+/* Glowing Elements */
+.glow-pink {
+  box-shadow: 0 0 20px rgba(236, 72, 153, 0.3);
+}
+
+.glow-pink-hover:hover {
+  box-shadow: 0 0 30px rgba(236, 72, 153, 0.6);
+}
+
+.text-glow-pink {
+  text-shadow: 0 0 10px rgba(236, 72, 153, 0.5);
+}
+
+.text-glow-gold {
+  text-shadow: 0 0 10px rgba(234, 179, 8, 0.5);
+}
+
+/* Keyframe Animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(3deg);
+  }
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  from, to { border-color: transparent }
+  50% { border-color: rgba(236, 72, 153, 0.75) }
+}
+
+@keyframes ripple {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+@keyframes bounce-slow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Animation Utilities */
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 8s ease-in-out infinite;
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 3s ease-in-out infinite;
+}
+
+/* Custom Cursor Glow */
+.cursor-glow {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(236, 72, 153, 0.15) 0%, rgba(139, 92, 246, 0.05) 50%, rgba(0, 0, 0, 0) 70%);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 1;
+  transition: width 0.2s, height 0.2s;
+}
+
+/* Scroll Animation Classes (used with Intersection Observer) */
+.reveal {
+  opacity: 0;
+  transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+  opacity: 1;
+}
+
+/* Specific reveal styles */
+.reveal-fade-up {
+  transform: translateY(40px);
+}
+.reveal-fade-up.active {
+  transform: translateY(0);
+}
+
+.reveal-fade-left {
+  transform: translateX(-40px);
+}
+.reveal-fade-left.active {
+  transform: translateX(0);
+}
+
+.reveal-fade-right {
+  transform: translateX(40px);
+}
+.reveal-fade-right.active {
+  transform: translateX(0);
+}
+
+.reveal-zoom-in {
+  transform: scale(0.9);
+}
+.reveal-zoom-in.active {
+  transform: scale(1);
+}
+
+.reveal-scale-up {
+  transform: scale(0.8);
+}
+.reveal-scale-up.active {
+  transform: scale(1);
+}
+
+/* Masonry Fallback Utilities */
+.masonry-grid {
+  display: flex;
+  margin-left: -16px; /* gutter size offset */
+  width: auto;
+}
+.masonry-column {
+  padding-left: 16px; /* gutter size */
+  background-clip: padding-box;
+}
+
+/* Handwritten Typography Class */
+.font-handwritten {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+}
